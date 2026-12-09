@@ -696,3 +696,16 @@ dialog::backdrop {
 .card:hover img {
     opacity: 1;
 }
+
+
+/* ==========================================
+   Chapter 3 Part II
+========================================== */
+
+/* ---------- Lab 21(A): Float Screenshots ---------- */
+
+.screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;
+}
