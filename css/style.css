@@ -834,3 +834,19 @@ footer {
 footer p {
     margin: 0.25rem 0;
 }
+
+
+/* ---------- Lab 23(C): Contact Links ---------- */
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: #FFFFFF;
+    border: 1px solid #d5dde8;
+}
