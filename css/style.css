@@ -589,8 +589,8 @@ header .tagline {
 }
 
 /* ---------- Header Navigation ---------- */
-header nav a:link,
-header nav a:visited {
+header a:link,
+header a:visited {
     color: #17324D;
     background-color: #FFFFFF;
     border: 1px solid #0F9D91;
@@ -728,4 +728,14 @@ pre {
     color:  #F2F7F7;
     padding: 1rem;
     overflow: auto;
+}
+
+/* ---------- Lab 22(A): Sticky Navigation ---------- */
+
+body > nav {
+    position: sticky;
+    top: 0;
+    background-color: #500234;
+    text-align: center;
+    padding: 0.5rem;
 }
