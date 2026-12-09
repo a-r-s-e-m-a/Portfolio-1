@@ -194,6 +194,7 @@ pre {
 /* Project cards */
 .card {
     background-color: #f6cece;
+    position: relative;
 }
 
 
@@ -750,4 +751,18 @@ a.back-to-top {
     color: #17324D;
     padding: 0.5rem 1rem;
     font-weight: 600;
+}
+
+
+/* ---------- Lab 22(C): New Project Badge ---------- */
+
+.badge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background-color: #FF7866;
+    color: #17324D;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
 }
