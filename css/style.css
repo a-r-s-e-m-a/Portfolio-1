@@ -720,3 +720,12 @@ dialog::backdrop {
 .card {
     overflow: auto;
 }
+
+/* ---------- Lab 21(C): Scrolling Code Box ---------- */
+
+pre {
+    background-color: #17324D;
+    color:  #F2F7F7;
+    padding: 1rem;
+    overflow: auto;
+}
