@@ -735,7 +735,19 @@ pre {
 body > nav {
     position: sticky;
     top: 0;
-    background-color: #500234;
+    background-color: #2e0101;
     text-align: center;
     padding: 0.5rem;
+}
+
+/* ---------- Lab 22(B): Fixed Back to Top Button ---------- */
+
+a.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: #FF7866;
+    color: #17324D;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
 }
