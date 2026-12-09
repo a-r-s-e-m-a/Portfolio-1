@@ -815,3 +815,22 @@ header img {
 .hero-text h1 {
     margin: 0 0 0.5rem;
 }
+
+/* ---------- Lab 23(B): Menu and Footer ---------- */
+
+body > nav {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}
