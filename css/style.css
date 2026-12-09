@@ -2,13 +2,20 @@
    Portfolio stylesheet — Arsema Yeshidnber
 ========================================== */
 
-/* Palette
-   Primary: #0F9D91 (teal)
-   Dark: #17324D (midnight navy)
-   Accent: #FF7866 (soft coral)
-   Light: #F2F7F7 (cool mist)
-   Surface: #FFFFFF (white)
-*/
+/* ---------- Lab 25(B): CSS Variables ---------- */
+:root {
+    --primary: #0F9D91;
+    --primary-dark: #17324D;
+    --accent: #FF7866;
+    --text: #17324D;
+    --muted: #526779;
+    --bg: #F2F7F7;
+    --surface: #FFFFFF;
+    --border: #d5dde8;
+    --overlay: rgba(242, 247, 247, 0.58);
+    --glow: #FFF0E8;
+    --space: 1rem;
+}
 
 /* ==========================================
    Lab 19(A): Universal Reset and Page Column
@@ -33,7 +40,7 @@ main {
     width: min(92%, 1100px);
     margin: 2rem auto;
     padding: 2rem;
-    background-color: #FFFFFF;
+    background-color: var(--surface);
     border: 1px solid rgba(23, 50, 77, 0.08);
     border-radius: 16px;
     box-shadow: 0 8px 30px rgba(23, 50, 77, 0.08);
@@ -46,7 +53,7 @@ header {
     padding: 3rem 1.5rem;
     margin-bottom: 2rem;
     background-color: #E8F3F2;
-    border-bottom: 4px solid #0F9D91;
+    border-bottom: 4px solid var(--primary);
 }
 
 /* ---------- Footer ---------- */
@@ -73,7 +80,7 @@ h1 {
 }
 
 h2 {
-    color: #0F9D91; /* Hexadecimal */
+    color: var(--primary); /* Hexadecimal */
 }
 
 h3 {
@@ -82,7 +89,7 @@ h3 {
 
 mark {
     background-color: rgba(255, 120, 102, 0.25); /* RGBA */
-    color: #17324D;
+    color: VAR(--PRIMARY-DARK);
 }
 
 /* ---------- Part B: CSS Units ---------- */
@@ -141,13 +148,13 @@ h2 {
 
 /* Links */
 a {
-    color: #0F9D91;
+    color: var(--primary);
     text-decoration: none;
 }
 
 /* Links when the mouse is over them */
 a:hover {
-    color: #FF7866;
+    color: VAR(--ACCENT);
 }
 
 /* Quotations */
@@ -178,8 +185,8 @@ pre {
 
 /* Main buttons */
 .btn {
-    background-color: #0F9D91;
-    color: #FFFFFF;
+    background-color: var(--primary);
+    color: var(--surface);
     font-family: inherit;
     font-size: 1rem;
     border: none;
@@ -236,9 +243,9 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-    border: 2px solid #0F9D91;
-    background-color: #FFFFFF;
-    color: #17324D;
+    border: 2px solid VAR(--PRIMARY);
+    background-color: var(--surface);
+    color: VAR(--PRIMARY-DARK);
     font-family: 'Inter', sans-serif;
     font-size: 1rem;
     padding: 0.65rem;
@@ -248,7 +255,7 @@ textarea {
 /* ---------- Abbreviation Attribute Selector ---------- */
 abbr[title] {
     cursor: help;
-    text-decoration: underline dotted #FF7866;
+    text-decoration: underline dotted VAR(--ACCENT);
     text-underline-offset: 3px;
 }
 
@@ -269,31 +276,31 @@ abbr[title] {
 /* External links */
 a[href^="https"]::after {
     content: " ↗";
-    color: #0F9D91;
+    color: VAR(--PRIMARY);
 }
 
 /* Email links */
 a[href^="mailto"]::before {
     content: "✉ ";
-    color: #0F9D91;
+    color: VAR(--PRIMARY);
 }
 
 /* Phone links */
 a[href^="tel"]::before {
     content: "☎ ";
-    color: #0F9D91;
+    color: VAR(--PRIMARY);
 }
 
 /* Download links */
 a[download]::before {
     content: "⬇ ";
-    color: #0F9D91;
+    color: VAR(--PRIMARY);
 }
 
 /* ---------- Section Heading Decoration ---------- */
 h2::before {
     content: "// ";
-    color: #FF7866;
+    color: VAR(--ACCENT);
     font-weight: 700;
 }
 
@@ -305,7 +312,7 @@ h2 + p::first-line {
 /* ---------- Links to Other HTML Pages ---------- */
 a[href$=".html"]::after {
     content: " →";
-    color: #FF7866;
+    color: VAR(--ACCENT);
 }
 
 /* Avoid adding the arrow to navigation links */
@@ -321,7 +328,7 @@ nav a[href$=".html"]::after {
 /* ---------- Link States: LoVe HAte ---------- */
 
 a:link {
-    color: #0F9D91;
+    color: VAR(--PRIMARY);
 }
 
 a:visited {
@@ -329,12 +336,12 @@ a:visited {
 }
 
 a:hover {
-    color: #FF7866;
+    color: VAR(--ACCENT);
     text-decoration: underline;
 }
 
 a:active {
-    color: #17324D;
+    color: VAR(--PRIMARY-DARK);
 }
 
 /* ---------- Button Hover Effects ---------- */
@@ -356,7 +363,7 @@ ol li:first-child {
 
 /* Every even-numbered table row */
 tbody tr:nth-child(even) {
-    background-color: #F2F7F7;
+    background-color: var(--bg);
 }
 
 /* ---------- Project Card Hover Effect ---------- */
@@ -382,7 +389,7 @@ header img {
     width: 150px;
     height: 150px;
     object-fit: cover;
-    border: 4px solid #FFFFFF;
+    border: 4px solid var(--surface);
     border-radius: 50%;
     box-shadow: 0 5px 15px rgba(23, 50, 77, 0.18);
 }
@@ -398,18 +405,18 @@ nav a {
     display: inline-block;
     padding: 0.7rem 1.2rem;
     margin: 0.3rem;
-    border: 1px solid #0F9D91;
+    border: 1px solid VAR(--PRIMARY);
     border-radius: 8px;
-    background-color: #FFFFFF;
-    color: #17324D;
+    background-color: var(--surface);
+    color: VAR(--PRIMARY-DARK);
     font-weight: 600;
     text-decoration: none;
     transition: all 0.25s ease;
 }
 
 nav a:hover {
-    background-color: #0F9D91;
-    color: #FFFFFF;
+    background-color: VAR(--PRIMARY);
+    color: var(--surface);
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(15, 157, 145, 0.2);
 }
@@ -438,19 +445,19 @@ aside {
 /* ---------- Aside Accent ---------- */
 
 aside {
-    background-color: #FFFFFF;
-    border-left: 6px solid #FF7866;
+    background-color: var(--surface);
+    border-left: 6px solid VAR(--ACCENT);
     box-shadow: 0 4px 15px rgba(23, 50, 77, 0.06);
 }
 
 /* ---------- Project Cards ---------- */
 
 .card {
-    background-color: #FFFFFF;
+    background-color: var(--surface);
     padding: 1.5rem;
     margin: 1.5rem 0;
     border: 1px solid #DCE6E6;
-    border-left: 4px solid #FF7866;
+    border-left: 4px solid VAR(--ACCENT);
     border-radius: 12px;
     box-shadow: 0 3px 12px rgba(23, 50, 77, 0.05);
     transition: transform 0.25s ease,
@@ -460,7 +467,7 @@ aside {
 
 
 .card:hover {
-    border-color: #0F9D91;
+    border-color: VAR(--PRIMARY);
     box-shadow: 0 8px 22px rgba(23, 50, 77, 0.1);
     transform: translateY(-4px);
 }
@@ -507,7 +514,7 @@ fieldset {
     padding: 1.5rem;
     border: 1px solid #DCE6E6;
     border-radius: 10px;
-    background-color: #FFFFFF;
+    background-color: var(--surface);
 }
 
 /* ---------- Form Inputs ---------- */
@@ -532,7 +539,7 @@ textarea {
 table {
     border-collapse: collapse;
     margin: 1.5rem 0;
-    background-color: #FFFFFF;
+    background-color: var(--surface);
     width: 100%;
 }
 
@@ -544,14 +551,14 @@ td {
 }
 
 th {
-    background-color: #17324D;
-    color: #FFFFFF;
+    background-color: VAR(--PRIMARY-DARK);
+    color: var(--surface);
     font-weight: 600;
 }
 
 caption {
     font-weight: 600;
-    color: #17324D;
+    color: VAR(--PRIMARY-DARK);
     padding: 0.75rem;
     text-align: left;
 }
@@ -566,12 +573,12 @@ ul ul {
 ========================================== */
 
 header {
-    background-color: #0F9D91;
+    background-color: VAR(--PRIMARY);
     background-image: url("../images/pattern.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    color: #FFFFFF;
+    color: var(--surface);
 }
 
 /* ==========================================
@@ -580,7 +587,7 @@ header {
 
 /* ---------- Header Name ---------- */
 header h1 {
-    color: #FFFFFF;
+    color: var(--surface);
 }
 
 /* ---------- Header Introduction ---------- */
@@ -592,21 +599,21 @@ header .tagline {
 /* ---------- Header Navigation ---------- */
 header a:link,
 header a:visited {
-    color: #17324D;
-    background-color: #FFFFFF;
-    border: 1px solid #0F9D91;
+    color: VAR(--PRIMARY-DARK);
+    background-color: var(--surface);
+    border: 1px solid VAR(--PRIMARY);
 }
 
 header nav a:hover {
-    background-color: #FF7866;
-    color: #17324D;
-    border-color: #FF7866;
+    background-color: VAR(--ACCENT);
+    color: VAR(--PRIMARY-DARK);
+    border-color: VAR(--ACCENT);
 }
 
 /* ---------- Hire Me Button ---------- */
 header .btn {
-    background-color: #FF7866;
-    color: #17324D;
+    background-color: VAR(--ACCENT);
+    color: VAR(--PRIMARY-DARK);
 }
 
 
@@ -626,7 +633,7 @@ header .btn {
     background-position: center;
     background-attachment: fixed;
 
-    color: #17324D;
+    color: VAR(--PRIMARY-DARK);
     border-radius: 16px;
     overflow: hidden;
 }
@@ -638,7 +645,7 @@ header .btn {
 #contact p,
 #contact label,
 #contact legend {
-    color: #17324D;
+    color: VAR(--PRIMARY-DARK);
     font-weight: 600;
 }
 
@@ -648,8 +655,8 @@ header .btn {
 #contact select,
 #contact textarea {
     background-color: rgba(255, 255, 255, 0.95);
-    color: #17324D;
-    border: 2px solid #0F9D91;
+    color: VAR(--PRIMARY-DARK);
+    border: 2px solid VAR(--PRIMARY);
 }
 
 
@@ -663,14 +670,14 @@ aside {
     background-image: radial-gradient(
         circle at top left,
         #FFF0E8,
-        #FFFFFF 70%
+        var(--surface) 70%
     );
 }
 
 /* Dark navy Footer */
 
 footer {
-    background-color: #17324D;
+    background-color: VAR(--PRIMARY-DARK);
     color: rgba(255, 255, 255, 0.85);
 }
 
@@ -726,7 +733,7 @@ dialog::backdrop {
 
 pre {
     background-color: #f99fba;
-    color:  #F2F7F7;
+    color:  var(--bg);
     padding: 1rem;
     overflow: auto;
 }
@@ -762,8 +769,8 @@ a.back-to-top {
     position: absolute;
     top: 0.75rem;
     right: 0.75rem;
-    background-color: #FF7866;
-    color: #17324D;
+    background-color: VAR(--ACCENT);
+    color: VAR(--PRIMARY-DARK);
     font-size: 0.75rem;
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
@@ -785,7 +792,7 @@ a.back-to-top {
     max-width: 420px;
     padding: 2rem;
     background-color: #f3c9c9;
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
     text-align: center;
 }
 
@@ -847,8 +854,8 @@ footer p {
 .contact-links p {
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: #FFFFFF;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
 }
 
 /* ---------- Lab 23(c): Skill Level Rows ---------- */
@@ -890,22 +897,22 @@ footer p {
 }
 
 .skill-card {
-    background-color: #FFFFFF;
+    background-color: var(--surface);
     padding: 1.5rem;
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
     border-radius: 12px;
     box-shadow: 0 3px 10px rgba(23, 50, 77, 0.08);
 }
 
 .skill-card h3 {
-    color: #17324D;
-    border-bottom: 2px solid #0F9D91;
+    color: VAR(--PRIMARY-DARK);
+    border-bottom: 2px solid VAR(--PRIMARY);
     padding-bottom: 0.5rem;
     margin-top: 0;
 }
 
 .skill-card h4 {
-    color: #0F9D91;
+    color: VAR(--PRIMARY);
     margin-bottom: 0.4rem;
 }
 
@@ -925,17 +932,17 @@ footer p {
 
 .skill-row label {
     font-weight: 600;
-    color: #17324D;
+    color: VAR(--PRIMARY-DARK);
 }
 
 .skill-row meter {
     width: 100%;
     height: 1rem;
-    accent-color: #0F9D91;
+    accent-color: VAR(--PRIMARY);
 }
 
 .skill-row span {
-    color: #17324D;
+    color: VAR(--PRIMARY-DARK);
     font-weight: 600;
     text-align: right;
 }
@@ -947,7 +954,7 @@ footer p {
 }
 
 .skill-card dt {
-    color: #0F9D91;
+    color: VAR(--PRIMARY);
     font-weight: 700;
 }
 
