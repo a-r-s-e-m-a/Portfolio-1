@@ -27,46 +27,51 @@
         Arsema Yeshidnber logo
     </canvas>
 
-    <h1> ARSEMA YESHIDNBER </h1>
-
     <img src="image\Profile pic.jpg"
          alt="Portrait of Arsema Yeshidnber"
          title="Arsema Yeshidnber"
          width="200"
          height="200">
 
-    <p class="tagline">
-    Software Engineering student passionate about technology, software development, and creating innovative solutions through continuous learning and problem-solving.
-    </p>
+    <div class="hero-text">
 
-    <button type="button"
-            class="btn"
-            onclick="document.getElementById('hireDialog').showModal()">
-        Hire me
-    </button>
+        <h1>ARSEMA YESHIDNBER</h1>
 
-    <dialog id="hireDialog">
-
-        <h2>Available for Internships</h2>
-
-        <p>
-            I am available for internships and freelance web projects from June 2027.
-        </p>
-
-        <p>
-            <a href="#contact">Send me a message</a>
-            or
-            <a href="files/cv.pdf" download>download my CV</a>.
+        <p class="tagline">
+            Software Engineering student passionate about technology, software development, and creating innovative solutions through continuous learning and problem-solving.
         </p>
 
         <button type="button"
-                onclick="document.getElementById('hireDialog').close()">
-            Close
+                class="btn"
+                onclick="document.getElementById('hireDialog').showModal()">
+            Hire me
         </button>
 
-    </dialog>
+        <dialog id="hireDialog">
+
+            <h2>Available for Internships</h2>
+
+            <p>
+                I am available for internships and freelance web projects from June 2027.
+            </p>
+
+            <p>
+                <a href="#contact">Send me a message</a>
+                or
+                <a href="files/cv.pdf" download>download my CV</a>.
+            </p>
+
+            <button type="button"
+                    onclick="document.getElementById('hireDialog').close()">
+                Close
+            </button>
+
+        </dialog>
+
+    </div>
 
 </header>
+
 <nav>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
