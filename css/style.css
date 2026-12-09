@@ -7,7 +7,7 @@
     --primary: #0F9D91;
     --primary-dark: #17324D;
     --accent: #FF7866;
-    --text: #17324D;
+    --text: #334557;
     --muted: #526779;
     --bg: #F2F7F7;
     --surface: #FFFFFF;
@@ -1043,10 +1043,10 @@ textarea {
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --primary: #6ea8ff;
-        --text: #e4e9f0;
+        --primary: #458cf6;
+        --text: #bccadd;
         --muted: #a9b6c6;
-        --bg: #0f1722;
+        --bg: #0b121b;
         --surface: #1b2635;
         --border: #2c3a4d;
         --overlay: rgba(15, 23, 34, 0.9);
@@ -1064,5 +1064,27 @@ textarea {
     .btn,
     nav a {
         min-height: 44px;
+    }
+}
+
+/* ---------- Lab 27(A): Transitions ---------- */
+
+.btn,
+nav a {
+    transition: background-color 0.3s ease;
+}
+
+.card img {
+    transition: opacity 0.3s ease;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
     }
 }
