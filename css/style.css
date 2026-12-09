@@ -966,3 +966,23 @@ footer p {
 .skill-card canvas {
     max-width: 100%;
 }
+
+/* ---------- Lab 26(B): Fix Sideways Scrolling ---------- */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+fieldset {
+    min-width: 0;
+}
+
+select,
+textarea {
+    max-width: 100%;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
