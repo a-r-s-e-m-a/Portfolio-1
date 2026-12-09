@@ -768,3 +768,23 @@ a.back-to-top {
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
 }
+
+/* ---------- Lab 22(E): Center Thank-You Message ---------- */
+
+.thanks-page {
+    position: relative;
+    min-height: 60vh;
+}
+
+.thanks-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 420px;
+    padding: 2rem;
+    background-color: #f3c9c9;
+    border: 1px solid #d5dde8;
+    text-align: center;
+}
