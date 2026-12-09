@@ -1057,3 +1057,12 @@ textarea {
         color: var(--text);
     }
 }
+
+/* ---------- Lab 26: Touch-Friendly Controls ---------- */
+
+@media (pointer: coarse) {
+    .btn,
+    nav a {
+        min-height: 44px;
+    }
+}
