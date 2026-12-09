@@ -739,6 +739,7 @@ body > nav {
     background-color: #2e0101;
     text-align: center;
     padding: 0.5rem;
+    z-index: 100;
 }
 
 /* ---------- Lab 22(B): Fixed Back to Top Button ---------- */
@@ -747,10 +748,11 @@ a.back-to-top {
     position: fixed;
     bottom: 1.5rem;
     right: 1.5rem;
-    background-color: #FF7866;
-    color: #17324D;
+    background-color: #d66d5f;
+    color: #082139;
     padding: 0.5rem 1rem;
     font-weight: 600;
+     z-index: 100;
 }
 
 
