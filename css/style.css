@@ -15,6 +15,7 @@
     --overlay: rgba(242, 247, 247, 0.58);
     --glow: #FFF0E8;
     --space: 1rem;
+    --radius: 0.5rem;
 }
 
 /* ==========================================
@@ -89,7 +90,7 @@ h3 {
 
 mark {
     background-color: rgba(255, 120, 102, 0.25); /* RGBA */
-    color: VAR(--PRIMARY-DARK);
+    color: var(--primary-dark);
 }
 
 /* ---------- Part B: CSS Units ---------- */
@@ -154,7 +155,7 @@ a {
 
 /* Links when the mouse is over them */
 a:hover {
-    color: VAR(--ACCENT);
+    color: var(--accent);
 }
 
 /* Quotations */
@@ -202,6 +203,7 @@ pre {
 .card {
     background-color: #f6cece;
     position: relative;
+    border-radius: var(--radius);
 }
 
 
@@ -243,7 +245,7 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-    border: 2px solid VAR(--PRIMARY);
+    border: 2px solid var(--primary);
     background-color: var(--surface);
     color: VAR(--text);
     font-family: 'Inter', sans-serif;
@@ -255,7 +257,7 @@ textarea {
 /* ---------- Abbreviation Attribute Selector ---------- */
 abbr[title] {
     cursor: help;
-    text-decoration: underline dotted VAR(--ACCENT);
+    text-decoration: underline dotted var(--accent);
     text-underline-offset: 3px;
 }
 
@@ -276,31 +278,31 @@ abbr[title] {
 /* External links */
 a[href^="https"]::after {
     content: " ↗";
-    color: VAR(--PRIMARY);
+    color: var(--primary);
 }
 
 /* Email links */
 a[href^="mailto"]::before {
     content: "✉ ";
-    color: VAR(--PRIMARY);
+    color: var(--primary);
 }
 
 /* Phone links */
 a[href^="tel"]::before {
     content: "☎ ";
-    color: VAR(--PRIMARY);
+    color: var(--primary);
 }
 
 /* Download links */
 a[download]::before {
     content: "⬇ ";
-    color: VAR(--PRIMARY);
+    color: var(--primary);
 }
 
 /* ---------- Section Heading Decoration ---------- */
 h2::before {
     content: "// ";
-    color: VAR(--ACCENT);
+    color: var(--accent);
     font-weight: 700;
 }
 
@@ -312,7 +314,7 @@ h2 + p::first-line {
 /* ---------- Links to Other HTML Pages ---------- */
 a[href$=".html"]::after {
     content: " →";
-    color: VAR(--ACCENT);
+    color: var(--accent);
 }
 
 /* Avoid adding the arrow to navigation links */
@@ -328,7 +330,7 @@ nav a[href$=".html"]::after {
 /* ---------- Link States: LoVe HAte ---------- */
 
 a:link {
-    color: VAR(--PRIMARY);
+    color: var(--primary);
 }
 
 a:visited {
@@ -336,18 +338,19 @@ a:visited {
 }
 
 a:hover {
-    color: VAR(--ACCENT);
+    color: var(--accent);
     text-decoration: underline;
 }
 
 a:active {
-    color: VAR(--PRIMARY-DARK);
+    color: var(--primary-dark);
 }
 
 /* ---------- Button Hover Effects ---------- */
 
 .btn:hover {
     background-color: #0B756D;
+    border-radius: var(--radius);
 }
 
 .btn-secondary:hover {
@@ -405,17 +408,17 @@ nav a {
     display: inline-block;
     padding: 0.7rem 1.2rem;
     margin: 0.3rem;
-    border: 1px solid VAR(--PRIMARY);
+    border: 1px solid var(--primary);
     border-radius: 8px;
     background-color: var(--surface);
-    color: VAR(--PRIMARY-DARK);
+    color: var(--primary-dark);
     font-weight: 600;
     text-decoration: none;
     transition: all 0.25s ease;
 }
 
 nav a:hover {
-    background-color: VAR(--PRIMARY);
+    background-color: var(--primary);
     color: var(--surface);
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(15, 157, 145, 0.2);
@@ -446,7 +449,7 @@ aside {
 
 aside {
     background-color: var(--surface);
-    border-left: 6px solid VAR(--ACCENT);
+    border-left: 6px solid var(--accent);
     box-shadow: 0 4px 15px rgba(23, 50, 77, 0.06);
 }
 
@@ -457,7 +460,7 @@ aside {
     padding: 1.5rem;
     margin: 1.5rem 0;
     border: 1px solid #DCE6E6;
-    border-left: 4px solid VAR(--ACCENT);
+    border-left: 4px solid var(--accent);
     border-radius: 12px;
     box-shadow: 0 3px 12px rgba(23, 50, 77, 0.05);
     transition: transform 0.25s ease,
@@ -467,7 +470,7 @@ aside {
 
 
 .card:hover {
-    border-color: VAR(--PRIMARY);
+    border-color: var(--primary);
     box-shadow: 0 8px 22px rgba(23, 50, 77, 0.1);
     transform: translateY(-4px);
 }
@@ -551,14 +554,14 @@ td {
 }
 
 th {
-    background-color: VAR(--PRIMARY-DARK);
+    background-color: var(--primary-dark);
     color: var(--surface);
     font-weight: 600;
 }
 
 caption {
     font-weight: 600;
-    color: VAR(--PRIMARY-DARK);
+    color: var(--primary-dark);
     padding: 0.75rem;
     text-align: left;
 }
@@ -573,7 +576,7 @@ ul ul {
 ========================================== */
 
 header {
-    background-color: VAR(--PRIMARY);
+    background-color: var(--primary);
     background-image: url("../images/pattern.png");
     background-repeat: no-repeat;
     background-position: center;
@@ -597,23 +600,23 @@ header .tagline {
 }
 
 /* ---------- Header Navigation ---------- */
-header a:link,
-header a:visited {
-    color: VAR(--PRIMARY-DARK);
+nav a:link,
+nav a:visited {
+    color: var(--primary-dark);
     background-color: var(--surface);
-    border: 1px solid VAR(--PRIMARY);
+    border: 1px solid var(--primary);
 }
 
-header nav a:hover {
-    background-color: VAR(--ACCENT);
-    color: VAR(--PRIMARY-DARK);
-    border-color: VAR(--ACCENT);
+nav a:hover {
+    background-color: var(--accent);
+    color: var(--primary-dark);
+    border-color: var(--accent);
 }
 
 /* ---------- Hire Me Button ---------- */
 header .btn {
-    background-color: VAR(--ACCENT);
-    color: VAR(--PRIMARY-DARK);
+    background-color: var(--accent);
+    color: var(--primary-dark);
 }
 
 
@@ -633,7 +636,7 @@ header .btn {
     background-position: center;
     background-attachment: fixed;
 
-    color: VAR(--PRIMARY-DARK);
+    color: var(--primary-dark);
     border-radius: 16px;
     overflow: hidden;
 }
@@ -645,7 +648,7 @@ header .btn {
 #contact p,
 #contact label,
 #contact legend {
-    color: VAR(--PRIMARY-DARK);
+    color: var(--primary-dark);
     font-weight: 600;
 }
 
@@ -655,8 +658,8 @@ header .btn {
 #contact select,
 #contact textarea {
     background-color: rgba(255, 255, 255, 0.95);
-    color: VAR(--PRIMARY-DARK);
-    border: 2px solid VAR(--PRIMARY);
+    color: var(--primary-dark);
+    border: 2px solid var(--primary);
 }
 
 
@@ -677,7 +680,7 @@ aside {
 /* Dark navy Footer */
 
 footer {
-    background-color: VAR(--PRIMARY-DARK);
+    background-color: var(--primary-dark);
     color: rgba(255, 255, 255, 0.85);
 }
 
@@ -769,8 +772,8 @@ a.back-to-top {
     position: absolute;
     top: 0.75rem;
     right: 0.75rem;
-    background-color: VAR(--ACCENT);
-    color: VAR(--PRIMARY-DARK);
+    background-color: var(--accent);
+    color: var(--primary-dark);
     font-size: 0.75rem;
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
@@ -794,6 +797,7 @@ a.back-to-top {
     background-color: #f3c9c9;
     border: 1px solid var(--border);
     text-align: center;
+    border-radius: var(--radius);
 }
 
 
@@ -856,6 +860,7 @@ footer p {
     padding: 0.4rem 0.8rem;
     background-color: var(--surface);
     border: 1px solid var(--border);
+    border-radius: var(--radius);
 }
 
 /* ---------- Lab 23(c): Skill Level Rows ---------- */
@@ -905,14 +910,14 @@ footer p {
 }
 
 .skill-card h3 {
-    color: VAR(--PRIMARY-DARK);
-    border-bottom: 2px solid VAR(--PRIMARY);
+    color: var(--primary-dark);
+    border-bottom: 2px solid var(--primary);
     padding-bottom: 0.5rem;
     margin-top: 0;
 }
 
 .skill-card h4 {
-    color: VAR(--PRIMARY);
+    color: var(--primary);
     margin-bottom: 0.4rem;
 }
 
@@ -932,17 +937,17 @@ footer p {
 
 .skill-row label {
     font-weight: 600;
-    color: VAR(--PRIMARY-DARK);
+    color: var(--primary-dark);
 }
 
 .skill-row meter {
     width: 100%;
     height: 1rem;
-    accent-color: VAR(--PRIMARY);
+    accent-color: var(--primary);
 }
 
 .skill-row span {
-    color: VAR(--PRIMARY-DARK);
+    color: var(--primary-dark);
     font-weight: 600;
     text-align: right;
 }
@@ -954,7 +959,7 @@ footer p {
 }
 
 .skill-card dt {
-    color: VAR(--PRIMARY);
+    color: var(--primary);
     font-weight: 700;
 }
 
@@ -1041,23 +1046,74 @@ textarea {
 
 /* ---------- Lab 26(D): Dark Mode ---------- */
 
+/* ---------- Dark Mode ---------- */
+
 @media (prefers-color-scheme: dark) {
     :root {
-        --primary: #458cf6;
-        --text: #bccadd;
-        --muted: #a9b6c6;
-        --bg: #0b121b;
-        --surface: #1b2635;
-        --border: #2c3a4d;
-        --overlay: rgba(15, 23, 34, 0.9);
-        --glow: #3a2e17;
+        --primary: #20B8A9;
+        --primary-dark: #20B8A9;
+        --accent: #FF897A;
+        --text: #F5F5F5;
+        --muted: #D0D0D0;
+        --bg: #171717;
+        --surface: #252525;
+        --border: #505050;
+        --overlay: rgba(23, 23, 23, 0.9);
+        --glow: #38302C;
+    }
+
+    body {
+        background-color: var(--bg) !important;
+        color: var(--text) !important;
+    }
+
+    header,
+    body > nav,
+    section,
+    aside,
+    .card,
+    .skills-grid,
+    .thanks-box {
+        color: var(--text);
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    p, li, span, label, strong,
+    td, th, caption {
+        color: var(--text);
+    }
+
+    nav a:link,
+    nav a:visited {
+        color: var(--text);
+        background-color: var(--surface);
+        border-color: var(--primary);
+    }
+
+    nav a:hover {
+        color: #FFFFFF;
+        background-color: var(--primary);
+    }
+
+    table {
+        background-color: var(--surface);
+        color: var(--text);
+    }
+
+    th {
+        background-color: #333333;
+        color: #FFFFFF;
+    }
+
+    td {
+        color: var(--text);
     }
 
     mark {
         color: var(--text);
+        background-color: var(--glow);
     }
 }
-
 /* ---------- Lab 26: Touch-Friendly Controls ---------- */
 
 @media (pointer: coarse) {
@@ -1140,4 +1196,13 @@ nav a {
 
 .badge {
     animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* ---------- Lab 27(C): Reduced Motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
 }
