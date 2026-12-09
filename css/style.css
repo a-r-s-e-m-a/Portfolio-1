@@ -724,7 +724,7 @@ dialog::backdrop {
 /* ---------- Lab 21(C): Scrolling Code Box ---------- */
 
 pre {
-    background-color: #17324D;
+    background-color: #f99fba;
     color:  #F2F7F7;
     padding: 1rem;
     overflow: auto;
