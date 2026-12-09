@@ -850,3 +850,11 @@ footer p {
     background-color: #FFFFFF;
     border: 1px solid #d5dde8;
 }
+
+/* ---------- Lab 23(c): Skill Level Rows ---------- */
+
+.skill-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
