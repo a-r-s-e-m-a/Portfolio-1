@@ -245,7 +245,7 @@ select,
 textarea {
     border: 2px solid VAR(--PRIMARY);
     background-color: var(--surface);
-    color: VAR(--PRIMARY-DARK);
+    color: VAR(--text);
     font-family: 'Inter', sans-serif;
     font-size: 1rem;
     padding: 0.65rem;
